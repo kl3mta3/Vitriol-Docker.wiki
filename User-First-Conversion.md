@@ -21,7 +21,7 @@ The conversion engine is the same one in the desktop Vitriol app, so anything do
 
 After signing in, you land on `/` — the main app.
 
-<!-- SCREENSHOT: The main app page (/) showing the top brand bar, the drop zone, an empty playlist, the bulk action buttons, and the toggles at the top right. -->
+![Main app page with drop zone and playlist](images/Main_App.png)
 
 Four sections:
 
@@ -36,11 +36,11 @@ Two ways:
 - **Drag-and-drop** from your file explorer into the drop zone
 - **Click** the drop zone to open a file picker
 
-<!-- SCREENSHOT: The app page mid-drag, showing a file hovering over the drop zone with the dotted border highlighted. -->
+![The app page mid-drag](images/Dragging_Dropping.png)
 
 Once a file is added, a row appears in the playlist:
 
-<!-- SCREENSHOT: A playlist row showing: checkbox, filename, source extension (.png), arrow, destination dropdown (empty), Transmute button, X button. -->
+![A playlist row](images/Main_App.png)
 
 The row shows:
 
@@ -60,7 +60,7 @@ The row shows:
 
 Click the dropdown next to the source extension. The list contains every format the engine can convert **from this source type** to.
 
-<!-- SCREENSHOT: The destination dropdown opened, showing the available target formats for a .png source (jpg, webp, avif, heic, gif, bmp, tiff, ico, etc.). -->
+![The destination dropdown opened](images/Main_Dropdown.png)
 
 If your role has any [disabled formats](Operator-Disabled-Formats), they're hidden from the list automatically.
 
@@ -72,7 +72,7 @@ Three options:
 2. **Transmute Selected** button — converts every row with a ticked checkbox
 3. **Transmute All** — converts every row regardless of selection
 
-<!-- SCREENSHOT: A playlist with three rows, mid-conversion: row 1 shows status glyph ✓ (done), row 2 shows … with a progress bar filling, row 3 shows · (queued). -->
+![ A playlist with three rows](images/Main_Midway.png)
 
 The status glyph cycles:
 - **·** (idle / queued)
@@ -86,7 +86,7 @@ The progress bar fills as bytes process through the engine. Most conversions tak
 
 When a row hits **✓ done**, the Transmute button changes to **Download**.
 
-<!-- SCREENSHOT: A done playlist row showing the green ✓ status glyph and the Download button replacing Transmute. -->
+![A done playlist row](images/Main_Done.png)
 
 Click it → the file downloads with the new extension and your browser's default download behavior.
 
@@ -96,7 +96,7 @@ Or use **Download Selected** at the bottom to grab multiple done rows as a zip.
 
 If you want to convert the same source to a different target without re-uploading:
 
-<!-- SCREENSHOT: A done row showing both the Download button and a smaller "↻ Re-transmute" button. -->
+![A done row showing both the Download button and Re-transmute" button](images/Main_Retransmute.png)
 
 Click **↻ Re-transmute** → the row's destination dropdown becomes editable again. Pick a new format, click Transmute. The source file is reused from server-side staging.
 
