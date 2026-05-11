@@ -32,9 +32,11 @@ Pending users in the `unverified` status (signed up but haven't clicked the veri
 
 Click **Manage** on any row.
 
-![The User dialog](User_Manage_Account.png)
+![The User dialog](images/User_Manage_Account.png)
 
 ### What you can change
+
+<img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="500" />
 
 | Field | Editable by |
 |---|---|
@@ -49,8 +51,6 @@ Click **Manage** on any row.
 | **Rate limit per minute** | Per-user override of the role default. Empty = use role default. |
 | **File Retention Age** | Per-user override of the role default. Empty = use role default. |
 | **File Retention Amount** | Per-user override of the role default. Empty = use role default. |
-
-<img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="600" />
 
 ### Saving
 
