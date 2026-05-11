@@ -36,7 +36,7 @@ Two ways:
 - **Drag-and-drop** from your file explorer into the drop zone
 - **Click** the drop zone to open a file picker
 
-![The app page mid-drag](images/Dragging_Dropping.png)
+![The app page mid-drag](images/Main_Drag_Drop.png)
 
 Once a file is added, a row appears in the playlist:
 
