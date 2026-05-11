@@ -31,15 +31,13 @@ Pending users in the `unverified` status (signed up but haven't clicked the veri
 ## Edit dialog
 
 Click **Manage** on any row.
-<div align="center">
+<br></br>
 <img src="images/User_Manage_Account.png" alt="Manage Account section" width="400" />
-</div>
 
+<br></br>
 ### What you can change
-
-<div align="center">
+<br></br>
 <img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="500" />
-</div>
 
 <br></br>
 
