@@ -32,15 +32,7 @@ Pending users in the `unverified` status (signed up but haven't clicked the veri
 
 Click **Manage** on any row.
 
-<img src="images/User_Manage_Account_Mini.png" alt="Manage Account section" width="400" />
-
-<img src="images/User_Reset_Password_Mini.png" alt="Reset Password section" width="400" />
-
-<img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="400" />
-
-<img src="images/User_Status_Mini.png" alt="Status section" width="400" />
-
-<img src="images/User_Danger_Zone_Mini.png" alt="Danger Zone section" width="400" />
+![The User dialog](User_Manage_Account.png)
 
 ### What you can change
 
@@ -57,6 +49,8 @@ Click **Manage** on any row.
 | **Rate limit per minute** | Per-user override of the role default. Empty = use role default. |
 | **File Retention Age** | Per-user override of the role default. Empty = use role default. |
 | **File Retention Amount** | Per-user override of the role default. Empty = use role default. |
+
+<img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="600" />
 
 ### Saving
 
