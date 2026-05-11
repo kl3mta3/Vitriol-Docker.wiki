@@ -40,7 +40,7 @@ Two ways:
 
 Once a file is added, a row appears in the playlist:
 
-![A playlist row](images/Main_App.png)
+![A playlist row](images/Main_Playlist.png)
 
 The row shows:
 
