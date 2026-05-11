@@ -40,7 +40,9 @@ Click **Manage** on any row.
 <div align="center">
 <img src="images/User_Rights_Limits_Mini.png" alt="Rights & Limits section" width="500" />
 </div>
+
 <br></br>
+
 | Field | Editable by |
 |---|---|
 | **Username** | Super admin only — others can't see this field |
