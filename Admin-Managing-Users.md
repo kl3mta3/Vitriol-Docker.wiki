@@ -32,15 +32,15 @@ Pending users in the `unverified` status (signed up but haven't clicked the veri
 
 Click **Manage** on any row.
 
-<img src="images/User_Manage_Account.png" alt="Manage Account section" width="600" />
+<img src="images/User_Manage_Account.png" alt="Manage Account section" width="200" />
 
-<img src="images/User_Reset_Password.png" alt="Reset Password section" width="600" />
+<img src="images/User_Reset_Password.png" alt="Reset Password section" width="200" />
 
-<img src="images/User_Rights_Limits.png" alt="Rights & Limits section" width="600" />
+<img src="images/User_Rights_Limits.png" alt="Rights & Limits section" width="200" />
 
-<img src="images/User_Status.png" alt="Status section" width="600" />
+<img src="images/User_Status.png" alt="Status section" width="200" />
 
-<img src="images/User_Danger_Zone.png" alt="Danger Zone section" width="600" />
+<img src="images/User_Danger_Zone.png" alt="Danger Zone section" width="200" />
 
 ### What you can change
 
