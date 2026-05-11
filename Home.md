@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="[resources/icons/logo-256.png](https://github.com/kl3mta3/Vitriol-Docker/blob/main/resources/icons/logo-256.png)" alt="Vitriol" width="160"/>
+  <img src="[https://github.com/kl3mta3/Vitriol-Docker/blob/main/resources/icons/logo-256.png](https://github.com/kl3mta3/Vitriol-Docker/blob/main/resources/icons/logo-256.png)" alt="Vitriol" width="160"/>
 </p>
 
 <p align="center">
