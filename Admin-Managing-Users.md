@@ -10,7 +10,7 @@ Specific actions inside the tab have their own permission gates — see the [Per
 
 ## The users table
 
-<!-- SCREENSHOT: /admin/users page showing the search box, total count, and the users table with columns: username, email, role, status, stone, sc, actions. -->
+![Main User List](images/User_List.png)
 
 Columns:
 
@@ -32,7 +32,15 @@ Pending users in the `unverified` status (signed up but haven't clicked the veri
 
 Click **Manage** on any row.
 
-<!-- SCREENSHOT: User edit dialog showing the username (read-only), email, role dropdown, custom role dropdown, status section, per-user grants section. -->
+<img src="images/User_Manage_Account.png" alt="Manage Account section" width="600" />
+
+<img src="images/User_Reset_Password.png" alt="Reset Password section" width="600" />
+
+<img src="images/User_Rights_Limits.png" alt="Rights & Limits section" width="600" />
+
+<img src="images/User_Status.png" alt="Status section" width="600" />
+
+<img src="images/User_Danger_Zone.png" alt="Danger Zone section" width="600" />
 
 ### What you can change
 
@@ -52,7 +60,6 @@ Click **Manage** on any row.
 
 Click **Save** at the bottom of the dialog. Changes take effect immediately — no Apply step, no reload required.
 
-<!-- SCREENSHOT: User edit dialog showing a success notification after Save. -->
 
 ## Bulk actions (none currently)
 
@@ -74,7 +81,7 @@ curl -X PATCH https://app.vitriol.rocks/api/v1/users/<id> \
 
 **Create User** button at the top of the tab.
 
-<!-- SCREENSHOT: The Create User dialog showing username, email, password, role fields. -->
+![The Create User dialog](images/User_Create.png)
 
 Useful when you don't want self-sign-up or need to provision someone before they exist in your IdP. The user gets an immediate account; you give them the password out-of-band.
 
@@ -84,7 +91,7 @@ The Create User dialog respects the same role-tier rules as the edit dialog — 
 
 **Delete** button in the edit dialog (red, bottom-left).
 
-<!-- SCREENSHOT: User edit dialog with the Delete button highlighted. Make sure the confirmation dialog is captured too if possible. -->
+![Delete User](images/User_Danger_Zone.png)
 
 Hard delete — the user row, their API keys, their OAuth identities, their job history all go. The conversion *output files* on disk also go (cascade via the `jobs` relationship).
 
@@ -105,7 +112,7 @@ Useful when a user forgets their password and you don't want to wait for them to
 
 In the edit dialog, **Reset credentials** button (only visible to admins/super-admin with `reset_other_creds` capability).
 
-<!-- SCREENSHOT: User edit dialog showing the Reset credentials button. -->
+![Reset credentials](images/User_Reset_Password.png)
 
 Type a new temporary password. The user can sign in with it once and immediately change it from their profile.
 
