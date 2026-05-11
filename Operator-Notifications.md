@@ -32,14 +32,14 @@ A catalog opens with one card per supported kind. Pick the one you want. Each ca
 
 Each kind has its own walkthrough:
 
-- **[Discord webhook](Notify-Discord.md)** — most common; post to a channel
-- **[Slack webhook](Notify-Slack.md)** — same shape as Discord
-- **[ntfy](Notify-ntfy.md)** — push notifications; public ntfy.sh or self-hosted
-- **[Gotify](Notify-Gotify.md)** — self-hosted push server
-- **[Telegram bot](Notify-Telegram.md)** — bot posts to a chat
-- **[Generic webhook](Notify-Generic-Webhook.md)** — arbitrary HTTP endpoint
-- **[Script](Notify-Script.md)** — bash one-liner for custom integrations
-- **[Bluesky](Notify-Bluesky.md)** — AT Protocol post via app password
+- **[Discord webhook](Notify-Discord)** — most common; post to a channel
+- **[Slack webhook](Notify-Slack)** — same shape as Discord
+- **[ntfy](Notify-ntfy)** — push notifications; public ntfy.sh or self-hosted
+- **[Gotify](Notify-Gotify)** — self-hosted push server
+- **[Telegram bot](Notify-Telegram)** — bot posts to a chat
+- **[Generic webhook](Notify-Generic-Webhook)** — arbitrary HTTP endpoint
+- **[Script](Notify-Script)** — bash one-liner for custom integrations
+- **[Bluesky](Notify-Bluesky)** — AT Protocol post via app password
 
 ## Testing a channel
 
@@ -79,4 +79,4 @@ If you had `discord_webhook_url` set in an older Vitriol version, it was automat
 
 ## Next
 
-→ **[SSO providers overview](SSO-Authentik.md)** — federated sign-in setup
+→ **[SSO providers overview](SSO-Authentik)** — federated sign-in setup

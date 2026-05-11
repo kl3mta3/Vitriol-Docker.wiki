@@ -129,4 +129,4 @@ Vitriol doesn't currently support OIDC RP-initiated logout — signing out of Vi
 
 ## Next
 
-→ **[Keycloak](SSO-Keycloak.md)** or **[Auth0](SSO-Auth0.md)** or **[Okta](SSO-Okta.md)**
+→ **[Keycloak](SSO-Keycloak)** or **[Auth0](SSO-Auth0)** or **[Okta](SSO-Okta)**

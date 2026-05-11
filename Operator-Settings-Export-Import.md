@@ -181,4 +181,4 @@ There's no way to update the hash without re-exporting. Don't hand-edit export f
 
 ## Next
 
-→ **[Recovery from /data/server_config.json](Operator-Recovery.md)** — emergency lockout flows
+→ **[Recovery from /data/server_config.json](Operator-Recovery)** — emergency lockout flows

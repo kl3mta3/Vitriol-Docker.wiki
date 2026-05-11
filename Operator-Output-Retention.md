@@ -109,4 +109,4 @@ Set all Max files and Max age values to 0 across all roles. The cleanup task sti
 
 ## Next
 
-→ **[Disabled formats](Operator-Disabled-Formats.md)** or **[Settings export & import](Operator-Settings-Export-Import.md)**
+→ **[Disabled formats](Operator-Disabled-Formats)** or **[Settings export & import](Operator-Settings-Export-Import)**

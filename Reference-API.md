@@ -189,4 +189,4 @@ Daily conversion limits are a separate counter — `429` with `Daily limit reach
 
 ## Next
 
-→ **[Glossary](Reference-Glossary.md)**
+→ **[Glossary](Reference-Glossary)**

@@ -44,7 +44,7 @@ Below those, the capability grid:
 
 <!-- SCREENSHOT: The capability grid section of the role-edit form showing checkboxes for view_app, run_conversion, use_stone, use_self_compile, view_profile, view_users_tab, view_server_tab, etc. -->
 
-Each row is one capability constant (full list in [Permissions matrix](Reference-Permissions-Matrix.md)). Check the ones you want this role to grant **in addition to** what the base role provides.
+Each row is one capability constant (full list in [Permissions matrix](Reference-Permissions-Matrix)). Check the ones you want this role to grant **in addition to** what the base role provides.
 
 Capabilities the base role already grants are pre-checked and disabled — you can't un-grant them. Capabilities the base role can't ever grant (e.g. `delete_admin` for a `user`-based role) are also disabled.
 
@@ -140,7 +140,7 @@ When both are set, **either one** is sufficient — they OR together. Use:
 
 ## Capability list
 
-See [Permissions matrix](Reference-Permissions-Matrix.md) for the full reference of what each capability gates.
+See [Permissions matrix](Reference-Permissions-Matrix) for the full reference of what each capability gates.
 
 ## Common questions
 
@@ -158,4 +158,4 @@ You can't — built-in roles have fixed identifiers (`super_admin`, `admin`, `us
 
 ## Next
 
-→ **[Approving pending users](Admin-Approving-Pending.md)**
+→ **[Approving pending users](Admin-Approving-Pending)**

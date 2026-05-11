@@ -63,8 +63,8 @@ The rule: **Public base URL = what users type, not what the container hears**. I
 
 ## Next
 
-→ **[Server secret key](Operator-Secret-Key.md)** — understand the encryption key before saving any secrets
+→ **[Server secret key](Operator-Secret-Key)** — understand the encryption key before saving any secrets
 
 Or skip ahead to:
 
-→ **[SMTP configuration](Operator-SMTP.md)**
+→ **[SMTP configuration](Operator-SMTP)**

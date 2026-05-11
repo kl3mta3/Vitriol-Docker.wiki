@@ -115,7 +115,7 @@ On failure, the error includes the exception class so you can diagnose:
 
 ## Common pitfalls
 
-**"It worked when I tested, now SMTP test fails after redeploy"** — the SECRET_KEY changed and the encrypted password is no longer decryptable. See [Server secret key](Operator-Secret-Key.md). Re-paste the password.
+**"It worked when I tested, now SMTP test fails after redeploy"** — the SECRET_KEY changed and the encrypted password is no longer decryptable. See [Server secret key](Operator-Secret-Key). Re-paste the password.
 
 **"Emails sent to Gmail go to spam"** — your From domain doesn't have SPF/DKIM/DMARC records that authorize this SMTP server. Set up at the DNS level via your provider's onboarding docs.
 
@@ -127,4 +127,4 @@ Uncheck **SMTP enabled** at the top of the section, click Save settings. Outboun
 
 ## Next
 
-→ **[Notification webhooks overview](Operator-Notifications.md)** — non-email channels for admin alerts
+→ **[Notification webhooks overview](Operator-Notifications)** — non-email channels for admin alerts

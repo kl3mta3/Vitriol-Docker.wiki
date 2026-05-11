@@ -6,7 +6,7 @@ The `/admin/users` tab is mission control for accounts: see who exists, what the
 
 Visible to anyone with the `view_users_tab` capability (default: super_admin + admin). Hidden from regular users.
 
-Specific actions inside the tab have their own permission gates — see the [Permissions matrix](Reference-Permissions-Matrix.md) for the full grid.
+Specific actions inside the tab have their own permission gates — see the [Permissions matrix](Reference-Permissions-Matrix) for the full grid.
 
 ## The users table
 
@@ -97,7 +97,7 @@ Restrictions:
 
 ## Suspending vs banning
 
-Different durations + recovery paths. Covered in detail in **[Suspending and banning](Admin-Suspending-Banning.md)**.
+Different durations + recovery paths. Covered in detail in **[Suspending and banning](Admin-Suspending-Banning)**.
 
 ## Resetting another user's credentials
 
@@ -115,7 +115,7 @@ Super admin can reset any user including admins; admins can only reset users bel
 
 If signup_default_role is `pending`, new sign-ups appear in the table with role `pending` and a special **Pending — Review** button on their row.
 
-See **[Approving pending users](Admin-Approving-Pending.md)** for the full flow.
+See **[Approving pending users](Admin-Approving-Pending)** for the full flow.
 
 ## Filtering & sorting
 
@@ -126,4 +126,4 @@ The Users tab is intentionally minimal. For complex reporting (e.g. "users activ
 
 ## Next
 
-→ **[Creating & assigning custom roles](Admin-Custom-Roles.md)**
+→ **[Creating & assigning custom roles](Admin-Custom-Roles)**

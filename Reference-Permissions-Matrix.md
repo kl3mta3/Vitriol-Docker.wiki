@@ -122,4 +122,4 @@ The "edit own row" cases bypass this — every user can edit their own profile v
 
 ## Next
 
-→ **[Format support](Reference-Format-Support.md)**
+→ **[Format support](Reference-Format-Support)**

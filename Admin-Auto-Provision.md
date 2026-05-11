@@ -172,4 +172,4 @@ Disabling provision doesn't delete existing Authentik users — only stops creat
 
 ## Next
 
-→ **[Audit log](Admin-Audit-Log.md)**
+→ **[Audit log](Admin-Audit-Log)**

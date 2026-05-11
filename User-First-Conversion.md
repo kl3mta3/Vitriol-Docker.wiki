@@ -62,7 +62,7 @@ Click the dropdown next to the source extension. The list contains every format 
 
 <!-- SCREENSHOT: The destination dropdown opened, showing the available target formats for a .png source (jpg, webp, avif, heic, gif, bmp, tiff, ico, etc.). -->
 
-If your role has any [disabled formats](Operator-Disabled-Formats.md), they're hidden from the list automatically.
+If your role has any [disabled formats](Operator-Disabled-Formats), they're hidden from the list automatically.
 
 ## Running the conversion
 
@@ -132,16 +132,16 @@ The status glyph hover-tooltip shows the full error for failures.
 
 ## What about Stone mode?
 
-That's a richer feature with its own page → **[Philosopher's Stone mode](User-Stone-Mode.md)**.
+That's a richer feature with its own page → **[Philosopher's Stone mode](User-Stone-Mode)**.
 
 ## Where do the files go after?
 
 Conversion outputs are stored on the server in `/data/outputs/`. Visible to you via:
 - The playlist (until you refresh or remove the row)
-- The Files tab — see **[Files tab](User-Files-Tab.md)**
+- The Files tab — see **[Files tab](User-Files-Tab)**
 
 Files get cleaned up per your role's retention policy — usually within a day or two for regular users. Download what you need, don't rely on Vitriol as long-term storage.
 
 ## Next
 
-→ **[Philosopher's Stone mode](User-Stone-Mode.md)** or **[Files tab](User-Files-Tab.md)**
+→ **[Philosopher's Stone mode](User-Stone-Mode)** or **[Files tab](User-Files-Tab)**

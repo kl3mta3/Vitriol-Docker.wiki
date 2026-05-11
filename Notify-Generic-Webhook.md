@@ -118,4 +118,4 @@ Vitriol's notification text doesn't contain characters that break JSON in practi
 
 ## Next
 
-→ **[Script](Notify-Script.md)** — for anything HTTP can't do
+→ **[Script](Notify-Script)** — for anything HTTP can't do

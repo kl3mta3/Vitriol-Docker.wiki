@@ -32,29 +32,29 @@ After signing in, the navigation bar at the top shows your username and a red `S
 
 The wizard creates a barebones install. To get a real deployment going, work through these pages in order:
 
-1. **[Network & public base URL](Operator-Network.md)** — set the URL users will type
-2. **[SMTP configuration](Operator-SMTP.md)** — required for email verification + password resets
-3. **[Notification webhooks](Operator-Notifications.md)** — Discord/Slack/etc. for admin alerts
-4. **[SSO providers](SSO-Authentik.md)** — Google, GitHub, or any OIDC IdP for federated sign-in
-5. **[SSL cert pull](Operator-SSL-Cert-Pull.md)** — only if you're terminating TLS yourself
+1. **[Network & public base URL](Operator-Network)** — set the URL users will type
+2. **[SMTP configuration](Operator-SMTP)** — required for email verification + password resets
+3. **[Notification webhooks](Operator-Notifications)** — Discord/Slack/etc. for admin alerts
+4. **[SSO providers](SSO-Authentik)** — Google, GitHub, or any OIDC IdP for federated sign-in
+5. **[SSL cert pull](Operator-SSL-Cert-Pull)** — only if you're terminating TLS yourself
 
 ## Cannot reach /setup?
 
 If you go to `https://your.host/` and don't get redirected to `/setup`, the database already has users. Either:
 
 - This isn't a fresh install — sign in with the credentials you used before.
-- Or the volume from a previous deployment is mounted at `/data` and survived. Either reset the volume (loses all data) or use the [recovery flow](Operator-Recovery.md) to reset the super admin password.
+- Or the volume from a previous deployment is mounted at `/data` and survived. Either reset the volume (loses all data) or use the [recovery flow](Operator-Recovery) to reset the super admin password.
 
 ## Cannot complete the wizard?
 
 The most common failure modes:
 
-**"Username already exists"** — There's already a super admin. Sign in with that account instead, or use [recovery](Operator-Recovery.md) if you've lost its credentials.
+**"Username already exists"** — There's already a super admin. Sign in with that account instead, or use [recovery](Operator-Recovery) if you've lost its credentials.
 
 **Page never loads** — The container isn't healthy. Check `docker logs <container>`:
 - Look for the `Vitriol web v... started; data dir=/data` line — means the app booted.
 - Look for `SECRET_KEY source: ...` — confirms the key resolution path.
-- A `VOLUME RESET DETECTED` error means your `/data` volume is mounting but came up empty despite the database file existing — see the [Server secret key](Operator-Secret-Key.md) page for diagnosis.
+- A `VOLUME RESET DETECTED` error means your `/data` volume is mounting but came up empty despite the database file existing — see the [Server secret key](Operator-Secret-Key) page for diagnosis.
 
 **Password rejected as too weak** — Vitriol enforces a minimum length (currently 8 characters). The form's error message tells you exactly what to fix.
 
@@ -70,8 +70,8 @@ VITRIOL_SUPERADMIN_PASSWORD=<a long random string>
 
 On boot, Vitriol creates the super admin from those values and skips `/setup` entirely. Useful for IaC-driven deployments where the credentials live in your secrets manager already.
 
-The env-var path *only* applies on first boot — once a super admin exists, these vars are ignored. To rotate the password later, use the in-app Profile page or the [recovery flow](Operator-Recovery.md).
+The env-var path *only* applies on first boot — once a super admin exists, these vars are ignored. To rotate the password later, use the in-app Profile page or the [recovery flow](Operator-Recovery).
 
 ## Next
 
-→ **[Network & public base URL](Operator-Network.md)**
+→ **[Network & public base URL](Operator-Network)**

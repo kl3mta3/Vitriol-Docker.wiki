@@ -59,7 +59,7 @@ If you accidentally trip a rate limit, Bluesky returns HTTP 429 and Vitriol logs
 
 **Public account**: posts are visible to everyone. Use a dedicated account ("vitriol-status") for public status pages.
 
-**Private account / DMs**: Bluesky doesn't support DM-to-app via API yet. If you want admin-only notifications, use a private Bluesky account that only your admin team follows, or pick a different channel kind ([Discord](Notify-Discord.md), [Telegram](Notify-Telegram.md), etc.).
+**Private account / DMs**: Bluesky doesn't support DM-to-app via API yet. If you want admin-only notifications, use a private Bluesky account that only your admin team follows, or pick a different channel kind ([Discord](Notify-Discord), [Telegram](Notify-Telegram), etc.).
 
 ## Troubleshooting
 
@@ -77,4 +77,4 @@ App passwords are stored Fernet-encrypted in the database (same convention as ev
 
 ## Next
 
-→ Back to **[Notification webhooks overview](Operator-Notifications.md)**, or → **[SSO providers](SSO-Authentik.md)**
+→ Back to **[Notification webhooks overview](Operator-Notifications)**, or → **[SSO providers](SSO-Authentik)**

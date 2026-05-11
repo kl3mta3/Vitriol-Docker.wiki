@@ -105,4 +105,4 @@ Inline toggle in the Vitriol OIDC providers table.
 
 ## Next
 
-→ Back to **[SSO Authentik](SSO-Authentik.md)** or onward to **[Operator SSL cert pull](Operator-SSL-Cert-Pull.md)**
+→ Back to **[SSO Authentik](SSO-Authentik)** or onward to **[Operator SSL cert pull](Operator-SSL-Cert-Pull)**

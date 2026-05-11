@@ -118,10 +118,10 @@ Edit → Test. The script runs once with `$VITRIOL_MESSAGE="Vitriol — test not
 
 The script is stored in the database as plaintext (in `config_json`). Treat it like any other Vitriol configuration: visible to anyone with super-admin access to `/admin/server`.
 
-If you embed secrets directly in the script (e.g. hard-coded API tokens), they're stored unencrypted. Better practice: put the secret in the Vitriol-side "Bearer token" field of a [Generic webhook](Notify-Generic-Webhook.md) where it's Fernet-encrypted at rest, and use the Generic webhook instead.
+If you embed secrets directly in the script (e.g. hard-coded API tokens), they're stored unencrypted. Better practice: put the secret in the Vitriol-side "Bearer token" field of a [Generic webhook](Notify-Generic-Webhook) where it's Fernet-encrypted at rest, and use the Generic webhook instead.
 
 Bash scripts have full filesystem access within the container (subject to UNIX permissions). They can read `/data/vitriol.db`, write to `/data/`, and exfil to any reachable network. The threat model here assumes you trust whoever has super-admin access to the server-settings page.
 
 ## Next
 
-→ **[Bluesky](Notify-Bluesky.md)**
+→ **[Bluesky](Notify-Bluesky)**

@@ -141,10 +141,10 @@ ORDER BY created_at DESC;
 If you want to ship audit events to an external SIEM (Splunk, Elastic, Datadog, etc.):
 
 - Tail `/data/vitriol.db`'s `audit_log` table with a separate process
-- Or set up a [Script notification channel](Notify-Script.md) that emits to syslog and trigger it after every audit event (not currently automatic — would need a code change to make every audit.log() call also fire a notification)
+- Or set up a [Script notification channel](Notify-Script) that emits to syslog and trigger it after every audit event (not currently automatic — would need a code change to make every audit.log() call also fire a notification)
 
 Easiest current path: nightly cron job that exports `audit_log` rows newer than the last run via `sqlite3` and ships them to your SIEM.
 
 ## Next
 
-→ Back to **[Managing users](Admin-Managing-Users.md)** or onward to **[End-user conversions](User-First-Conversion.md)**
+→ Back to **[Managing users](Admin-Managing-Users)** or onward to **[End-user conversions](User-First-Conversion)**

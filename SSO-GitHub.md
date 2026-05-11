@@ -104,4 +104,4 @@ Uncheck **GitHub enabled**, click Save. Button disappears from `/signin` without
 
 ## Next
 
-→ **[Microsoft Entra ID](SSO-Microsoft-Entra.md)** or **[Keycloak](SSO-Keycloak.md)**
+→ **[Microsoft Entra ID](SSO-Microsoft-Entra)** or **[Keycloak](SSO-Keycloak)**

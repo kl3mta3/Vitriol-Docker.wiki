@@ -24,7 +24,7 @@ Columns:
 | **When** | Finished timestamp, relative ("3 hours ago") |
 | **Actions** | Download / Re-transmute / Delete buttons |
 
-Files that have been cleaned up by retention don't appear here — see [Output retention](Operator-Output-Retention.md) for the policy.
+Files that have been cleaned up by retention don't appear here — see [Output retention](Operator-Output-Retention) for the policy.
 
 ## Actions
 
@@ -98,7 +98,7 @@ Users don't need to know any of this. The Files tab is the user-facing view; the
 
 ## Why files disappear
 
-The cleanup task ([Output retention](Operator-Output-Retention.md)) runs every 30 minutes and deletes files according to the per-role policy. Default for users:
+The cleanup task ([Output retention](Operator-Output-Retention)) runs every 30 minutes and deletes files according to the per-role policy. Default for users:
 - Max 20 files (oldest get pruned)
 - Max 24-hour age (older than that gets deleted)
 
@@ -116,4 +116,4 @@ Future versions may add a "download everything as zip" action.
 
 ## Next
 
-→ **[Profile settings](User-Profile.md)** or **[API keys & the CLI](User-API-Keys-CLI.md)**
+→ **[Profile settings](User-Profile)** or **[API keys & the CLI](User-API-Keys-CLI)**

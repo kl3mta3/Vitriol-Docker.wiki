@@ -26,63 +26,63 @@ Keep images under 600 KB each. Crop to the relevant region — full-page screens
 
 ### Operator setup (first-time deployment)
 
-- [First-boot wizard & super admin](Operator-First-Boot.md)
-- [Network & public base URL](Operator-Network.md)
-- [Server secret key](Operator-Secret-Key.md)
-- [SMTP configuration](Operator-SMTP.md)
-- [Notification webhooks overview](Operator-Notifications.md)
-- [SSL cert pull](Operator-SSL-Cert-Pull.md)
-- [Output retention policies](Operator-Output-Retention.md)
-- [Disabled formats (three-tier system)](Operator-Disabled-Formats.md)
-- [Settings export & import](Operator-Settings-Export-Import.md)
-- [Recovery from /data/server_config.json](Operator-Recovery.md)
+- [First-boot wizard & super admin](Operator-First-Boot)
+- [Network & public base URL](Operator-Network)
+- [Server secret key](Operator-Secret-Key)
+- [SMTP configuration](Operator-SMTP)
+- [Notification webhooks overview](Operator-Notifications)
+- [SSL cert pull](Operator-SSL-Cert-Pull)
+- [Output retention policies](Operator-Output-Retention)
+- [Disabled formats (three-tier system)](Operator-Disabled-Formats)
+- [Settings export & import](Operator-Settings-Export-Import)
+- [Recovery from /data/server_config.json](Operator-Recovery)
 
 ### SSO providers (one page per IdP)
 
-- [Authentik](SSO-Authentik.md) — includes auto-provisioning setup
-- [Google](SSO-Google.md)
-- [GitHub](SSO-GitHub.md)
-- [Microsoft Entra ID (Azure AD)](SSO-Microsoft-Entra.md)
-- [Keycloak](SSO-Keycloak.md)
-- [Auth0](SSO-Auth0.md)
-- [Okta](SSO-Okta.md)
+- [Authentik](SSO-Authentik) — includes auto-provisioning setup
+- [Google](SSO-Google)
+- [GitHub](SSO-GitHub)
+- [Microsoft Entra ID (Azure AD)](SSO-Microsoft-Entra)
+- [Keycloak](SSO-Keycloak)
+- [Auth0](SSO-Auth0)
+- [Okta](SSO-Okta)
 
 ### Notification channels (one page per kind)
 
-- [Discord webhook](Notify-Discord.md)
-- [Slack webhook](Notify-Slack.md)
-- [ntfy](Notify-ntfy.md)
-- [Gotify](Notify-Gotify.md)
-- [Telegram bot](Notify-Telegram.md)
-- [Generic webhook](Notify-Generic-Webhook.md)
-- [Script](Notify-Script.md)
-- [Bluesky](Notify-Bluesky.md)
+- [Discord webhook](Notify-Discord)
+- [Slack webhook](Notify-Slack)
+- [ntfy](Notify-ntfy)
+- [Gotify](Notify-Gotify)
+- [Telegram bot](Notify-Telegram)
+- [Generic webhook](Notify-Generic-Webhook)
+- [Script](Notify-Script)
+- [Bluesky](Notify-Bluesky)
 
 ### Admin workflows
 
-- [Managing users](Admin-Managing-Users.md)
-- [Creating & assigning custom roles](Admin-Custom-Roles.md)
-- [Approving pending users](Admin-Approving-Pending.md)
-- [Suspending and banning](Admin-Suspending-Banning.md)
-- [Auto-provisioning users to Authentik](Admin-Auto-Provision.md)
-- [Audit log & history](Admin-Audit-Log.md)
+- [Managing users](Admin-Managing-Users)
+- [Creating & assigning custom roles](Admin-Custom-Roles)
+- [Approving pending users](Admin-Approving-Pending)
+- [Suspending and banning](Admin-Suspending-Banning)
+- [Auto-provisioning users to Authentik](Admin-Auto-Provision)
+- [Audit log & history](Admin-Audit-Log)
 
 ### End-user guides
 
-- [Converting your first file](User-First-Conversion.md)
-- [Philosopher's Stone mode](User-Stone-Mode.md)
-- [Self-compile outputs (.py / .exe)](User-Self-Compile.md)
-- [Files tab — retention & re-download](User-Files-Tab.md)
-- [Profile settings](User-Profile.md)
-- [API keys & the CLI](User-API-Keys-CLI.md)
-- [Themes](User-Themes.md)
+- [Converting your first file](User-First-Conversion)
+- [Philosopher's Stone mode](User-Stone-Mode)
+- [Self-compile outputs (.py / .exe)](User-Self-Compile)
+- [Files tab — retention & re-download](User-Files-Tab)
+- [Profile settings](User-Profile)
+- [API keys & the CLI](User-API-Keys-CLI)
+- [Themes](User-Themes)
 
 ### Reference
 
-- [Permissions matrix](Reference-Permissions-Matrix.md)
-- [Supported file formats](Reference-Format-Support.md)
-- [API endpoints quick-reference](Reference-API.md)
-- [Glossary](Reference-Glossary.md)
+- [Permissions matrix](Reference-Permissions-Matrix)
+- [Supported file formats](Reference-Format-Support)
+- [API endpoints quick-reference](Reference-API)
+- [Glossary](Reference-Glossary)
 
 ---
 

@@ -88,10 +88,10 @@ One bot can post to many chats — add one Vitriol channel row per chat ID. Or u
 
 ## Notes
 
-Telegram bots can post arbitrary text. Vitriol uses plain text (no Markdown / MarkdownV2 / HTML formatting). If you want rich formatting, use a [Generic webhook](Notify-Generic-Webhook.md) and set the `parse_mode` parameter in your body template.
+Telegram bots can post arbitrary text. Vitriol uses plain text (no Markdown / MarkdownV2 / HTML formatting). If you want rich formatting, use a [Generic webhook](Notify-Generic-Webhook) and set the `parse_mode` parameter in your body template.
 
 Telegram rate-limits bots to roughly 30 messages per second across all chats — well above what Vitriol's signup-triggered notifications would ever produce.
 
 ## Next
 
-→ **[Generic webhook](Notify-Generic-Webhook.md)** — anything not on the catalog list
+→ **[Generic webhook](Notify-Generic-Webhook)** — anything not on the catalog list

@@ -51,7 +51,7 @@ Username + password style auth, sent as the `Authorization: Basic <b64(user:pass
 
 ## Priority, tags, and other ntfy features
 
-Vitriol posts a plain text body with the notification message. ntfy supports rich features via headers (priority, tags, click URL, etc.) but Vitriol's stock handler keeps it simple. If you want priority-tagged notifications, route through a [Generic webhook](Notify-Generic-Webhook.md) instead and set the headers there.
+Vitriol posts a plain text body with the notification message. ntfy supports rich features via headers (priority, tags, click URL, etc.) but Vitriol's stock handler keeps it simple. If you want priority-tagged notifications, route through a [Generic webhook](Notify-Generic-Webhook) instead and set the headers there.
 
 ## Troubleshooting
 
@@ -73,4 +73,4 @@ Configure on the server side using ntfy's `auth-file` directive; the Vitriol sid
 
 ## Next
 
-→ **[Gotify](Notify-Gotify.md)** — alternative self-hosted push gateway
+→ **[Gotify](Notify-Gotify)** — alternative self-hosted push gateway

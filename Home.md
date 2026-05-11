@@ -16,16 +16,16 @@ A self-hosted multi-user file converter. Drag-drop documents, images, audio, and
 
 ## I'm setting up Vitriol for the first time
 
-Start with **[First-boot wizard & super admin](Operator-First-Boot.md)**, then work through the operator setup pages in order.
+Start with **[First-boot wizard & super admin](Operator-First-Boot)**, then work through the operator setup pages in order.
 
 ## I'm an admin managing users
 
-See **[Managing users](Admin-Managing-Users.md)** and **[Creating & assigning custom roles](Admin-Custom-Roles.md)**.
+See **[Managing users](Admin-Managing-Users)** and **[Creating & assigning custom roles](Admin-Custom-Roles)**.
 
 ## I'm a user just trying to convert a file
 
-See **[Converting your first file](User-First-Conversion.md)**.
+See **[Converting your first file](User-First-Conversion)**.
 
 ## Full index
 
-See [README.md](README.md) for the complete page list.
+See [README.md](README) for the complete page list.

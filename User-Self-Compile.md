@@ -111,4 +111,4 @@ You can't self-compile to anything else.
 
 ## Next
 
-→ **[Files tab](User-Files-Tab.md)** — finding past conversions
+→ **[Files tab](User-Files-Tab)** — finding past conversions

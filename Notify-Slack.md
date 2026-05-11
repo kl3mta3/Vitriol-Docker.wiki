@@ -57,7 +57,7 @@ Slack supports its own [mrkdwn](https://api.slack.com/reference/surfaces/formatt
 - `` `code` `` — inline code
 - `<https://url|label>` — labeled link
 
-Vitriol's notification text uses safe characters — usernames, emails, and short status descriptions — so formatting differences between Slack and Discord rarely matter. If you need richer formatting, post-process via a custom integration in the [Generic webhook](Notify-Generic-Webhook.md) kind.
+Vitriol's notification text uses safe characters — usernames, emails, and short status descriptions — so formatting differences between Slack and Discord rarely matter. If you need richer formatting, post-process via a custom integration in the [Generic webhook](Notify-Generic-Webhook) kind.
 
 ## Multiple Slack workspaces
 
@@ -73,4 +73,4 @@ Add one row per workspace. Every enabled row receives every notification.
 
 ## Next
 
-→ **[ntfy](Notify-ntfy.md)** (push notifications, public or self-hosted)
+→ **[ntfy](Notify-ntfy)** (push notifications, public or self-hosted)

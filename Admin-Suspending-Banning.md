@@ -120,7 +120,7 @@ Sometimes you suspend/ban and the user just gives up. If you decide to let them 
 2. Use **Reset credentials** in the edit dialog to set a temporary password
 3. Email them out-of-band that they're reinstated + give them the temp password
 
-If the suspension lasted long enough that they've forgotten their password and don't have email access anymore, the [recovery flow](Operator-Recovery.md) doesn't help here — that's super-admin-only. Just delete their account and let them sign up fresh.
+If the suspension lasted long enough that they've forgotten their password and don't have email access anymore, the [recovery flow](Operator-Recovery) doesn't help here — that's super-admin-only. Just delete their account and let them sign up fresh.
 
 ## Common pitfalls
 
@@ -150,4 +150,4 @@ curl -X POST https://app.vitriol.rocks/api/v1/users/<id>/ban \
 
 ## Next
 
-→ **[Auto-provisioning users to Authentik](Admin-Auto-Provision.md)** or **[Audit log](Admin-Audit-Log.md)**
+→ **[Auto-provisioning users to Authentik](Admin-Auto-Provision)** or **[Audit log](Admin-Audit-Log)**

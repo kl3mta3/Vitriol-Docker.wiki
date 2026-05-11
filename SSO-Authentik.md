@@ -166,4 +166,4 @@ If the Authentik API call fails (token revoked, network blip, etc.), the Vitriol
 
 ## Next
 
-→ **[Google](SSO-Google.md)** or back to **[Notification webhooks](Operator-Notifications.md)**
+→ **[Google](SSO-Google)** or back to **[Notification webhooks](Operator-Notifications)**

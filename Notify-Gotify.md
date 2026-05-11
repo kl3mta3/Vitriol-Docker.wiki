@@ -86,4 +86,4 @@ After it starts, sign in to `http://localhost:8080`, change the default password
 
 ## Next
 
-→ **[Telegram bot](Notify-Telegram.md)**
+→ **[Telegram bot](Notify-Telegram)**

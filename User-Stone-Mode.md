@@ -95,7 +95,7 @@ When converting *to* `.py` or `.exe` with Stone on, you get a runnable script/bi
 - Has the original bytes embedded
 - When executed, writes those bytes to a sibling file (e.g. running `secret.exe` produces `secret.pdf` next to it)
 
-This requires the `use_self_compile` capability — see **[Self-compile outputs](User-Self-Compile.md)**.
+This requires the `use_self_compile` capability — see **[Self-compile outputs](User-Self-Compile)**.
 
 ## Format pairs that don't work with Stone
 
@@ -128,4 +128,4 @@ If a format pair isn't supported in Stone mode, Vitriol either falls back to a r
 
 ## Next
 
-→ **[Self-compile outputs](User-Self-Compile.md)** — Stone's executable variant
+→ **[Self-compile outputs](User-Self-Compile)** — Stone's executable variant

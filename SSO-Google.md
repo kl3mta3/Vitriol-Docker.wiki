@@ -113,4 +113,4 @@ Uncheck **Google enabled** in the SSO providers section, click Save. The "Contin
 
 ## Next
 
-→ **[GitHub](SSO-GitHub.md)** or **[Microsoft Entra ID](SSO-Microsoft-Entra.md)**
+→ **[GitHub](SSO-GitHub)** or **[Microsoft Entra ID](SSO-Microsoft-Entra)**

@@ -186,4 +186,4 @@ docker kill --signal=HUP my-nginx
 
 ## Next
 
-→ **[Output retention](Operator-Output-Retention.md)** or **[Disabled formats](Operator-Disabled-Formats.md)**
+→ **[Output retention](Operator-Output-Retention)** or **[Disabled formats](Operator-Disabled-Formats)**

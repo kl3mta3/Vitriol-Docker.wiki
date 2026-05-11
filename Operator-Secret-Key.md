@@ -98,4 +98,4 @@ If your threat model requires true at-rest protection, set `SECRET_KEY` as an en
 
 ## Next
 
-→ **[SMTP configuration](Operator-SMTP.md)**
+→ **[SMTP configuration](Operator-SMTP)**

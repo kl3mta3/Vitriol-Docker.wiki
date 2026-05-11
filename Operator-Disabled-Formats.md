@@ -115,4 +115,4 @@ Clear the offending tier's cell (delete the extension from the comma list) and c
 
 ## Next
 
-→ **[Settings export & import](Operator-Settings-Export-Import.md)**
+→ **[Settings export & import](Operator-Settings-Export-Import)**

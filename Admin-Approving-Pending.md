@@ -57,7 +57,7 @@ Click **Approve**. The transition:
 
 1. Sets `user.role` to the chosen role
 2. Marks the `ApprovalRequest` row as `approved`, recording who approved and when
-3. If any OIDC provider has **Auto-provision on approve** enabled, fires the provisioning POST (see [Auto-provisioning](Admin-Auto-Provision.md))
+3. If any OIDC provider has **Auto-provision on approve** enabled, fires the provisioning POST (see [Auto-provisioning](Admin-Auto-Provision))
 4. Records the action in the audit log
 5. The user can now sign in
 
@@ -120,4 +120,4 @@ curl https://app.vitriol.rocks/api/v1/audit?action=user_approve \
 
 ## Next
 
-→ **[Suspending and banning](Admin-Suspending-Banning.md)** or **[Auto-provisioning users to Authentik](Admin-Auto-Provision.md)**
+→ **[Suspending and banning](Admin-Suspending-Banning)** or **[Auto-provisioning users to Authentik](Admin-Auto-Provision)**

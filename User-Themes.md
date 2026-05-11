@@ -75,4 +75,4 @@ If you have your own browser-level color overrides (e.g. Dark Reader extension),
 
 ## Next
 
-→ Back to **[Profile settings](User-Profile.md)** or onward to **[Reference](Reference-Permissions-Matrix.md)**
+→ Back to **[Profile settings](User-Profile)** or onward to **[Reference](Reference-Permissions-Matrix)**

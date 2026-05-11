@@ -8,7 +8,7 @@ The destination-format dropdown for a given source file shows the **intersection
 
 1. What the engine can convert *from* this source extension
 2. The output formats the engine can write
-3. Minus the formats disabled by [the tiered Disabled formats system](Operator-Disabled-Formats.md) for the user's role
+3. Minus the formats disabled by [the tiered Disabled formats system](Operator-Disabled-Formats) for the user's role
 
 So a `.pdf` source might offer 30 target formats for an admin and 15 for a regular user (because some are user-disabled).
 
@@ -80,7 +80,7 @@ Via py7zr + zstandard + stdlib:
 
 Targets: `.py`, `.exe`
 
-Inputs: anything the engine reads — produces a script/binary that emits the original when run. See [Self-compile outputs](User-Self-Compile.md).
+Inputs: anything the engine reads — produces a script/binary that emits the original when run. See [Self-compile outputs](User-Self-Compile).
 
 ## Format aliases recently removed
 
@@ -121,7 +121,7 @@ Response:
 
 `targets_for` is the per-source map the dropdown uses — what each source extension can convert *to*.
 
-The list returned is already filtered for your role's [disabled formats](Operator-Disabled-Formats.md), so it reflects what you can actually do.
+The list returned is already filtered for your role's [disabled formats](Operator-Disabled-Formats), so it reflects what you can actually do.
 
 ## Adding new formats (developers only)
 
@@ -145,4 +145,4 @@ Stone-enabled pairs are the same UI dropdown — if Stone is on and you pick a n
 
 ## Next
 
-→ **[API endpoints quick-reference](Reference-API.md)** or **[Glossary](Reference-Glossary.md)**
+→ **[API endpoints quick-reference](Reference-API)** or **[Glossary](Reference-Glossary)**

@@ -10,9 +10,9 @@ Vitriol-specific terminology you'll see in the UI, the docs, and the codebase.
 
 **AT Protocol** — Bluesky's underlying federation protocol. Vitriol's Bluesky notification kind uses AT Protocol's `createRecord` XRPC.
 
-**Audit log** — every administrative action writes a row to the `audit_log` table for compliance + debugging. See [Admin → Audit log](Admin-Audit-Log.md).
+**Audit log** — every administrative action writes a row to the `audit_log` table for compliance + debugging. See [Admin → Audit log](Admin-Audit-Log).
 
-**Auto-provisioning** — when an admin approves a pending Vitriol user, Vitriol automatically creates a matching user in the configured IdP (currently Authentik only). See [Admin → Auto-provision](Admin-Auto-Provision.md).
+**Auto-provisioning** — when an admin approves a pending Vitriol user, Vitriol automatically creates a matching user in the configured IdP (currently Authentik only). See [Admin → Auto-provision](Admin-Auto-Provision).
 
 ## B
 
@@ -64,7 +64,7 @@ Vitriol-specific terminology you'll see in the UI, the docs, and the codebase.
 
 **Fernet** — symmetric encryption scheme (AES-128-CBC + HMAC-SHA256). What Vitriol uses to encrypt at-rest secrets (SMTP password, OAuth secrets, etc.) with a PBKDF2-derived key from the `SECRET_KEY`.
 
-**Files tab** — UI page (`/files`) showing your conversion outputs still on disk. See [User → Files tab](User-Files-Tab.md).
+**Files tab** — UI page (`/files`) showing your conversion outputs still on disk. See [User → Files tab](User-Files-Tab).
 
 **Format** — a file type (PNG, PDF, MP3, etc.). Vitriol's engine converts between hundreds of formats.
 
@@ -132,7 +132,7 @@ Vitriol-specific terminology you'll see in the UI, the docs, and the codebase.
 
 **OIDC** — OpenID Connect. An identity layer on top of OAuth2. Vitriol speaks OIDC for sign-in (issuer URL + discovery + ID token validation).
 
-**Output retention** — per-role policy for how long converted files stay on disk before automatic cleanup. See [Operator → Output retention](Operator-Output-Retention.md).
+**Output retention** — per-role policy for how long converted files stay on disk before automatic cleanup. See [Operator → Output retention](Operator-Output-Retention).
 
 ## P
 
@@ -186,7 +186,7 @@ Vitriol-specific terminology you'll see in the UI, the docs, and the codebase.
 
 **SSO** — Single Sign-On. Federated authentication where users sign in via an IdP.
 
-**Stone** — Philosopher's Stone mode. Cross-format byte-preserving conversion where the original file's bytes are hidden inside the output via steganography. See [User → Stone mode](User-Stone-Mode.md).
+**Stone** — Philosopher's Stone mode. Cross-format byte-preserving conversion where the original file's bytes are hidden inside the output via steganography. See [User → Stone mode](User-Stone-Mode).
 
 **Sub** — OIDC "subject" claim. The IdP's stable user identifier, used by Vitriol to match repeated sign-ins.
 
@@ -247,4 +247,4 @@ Vitriol-specific terminology you'll see in the UI, the docs, and the codebase.
 
 ## Next
 
-→ Back to **[Wiki home](Home.md)** or **[Permissions matrix](Reference-Permissions-Matrix.md)**
+→ Back to **[Wiki home](Home)** or **[Permissions matrix](Reference-Permissions-Matrix)**

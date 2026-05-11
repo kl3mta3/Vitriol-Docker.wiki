@@ -56,7 +56,7 @@ For admins additionally:
 | Edit server settings | `PATCH /api/v1/server/settings` |
 | Restart server | `POST /api/v1/server/restart` |
 
-See [API endpoints quick-reference](Reference-API.md) for the full list.
+See [API endpoints quick-reference](Reference-API) for the full list.
 
 ## Submitting a conversion via API
 
@@ -211,4 +211,4 @@ Revoking is immediate — the next API call with that key returns 401.
 
 ## Next
 
-→ **[Themes](User-Themes.md)** or back to **[Profile settings](User-Profile.md)**
+→ **[Themes](User-Themes)** or back to **[Profile settings](User-Profile)**

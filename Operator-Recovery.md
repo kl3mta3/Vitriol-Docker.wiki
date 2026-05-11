@@ -128,4 +128,4 @@ The file's contents stay in volume snapshots, backups, and logs until rotated. T
 
 ## Next
 
-→ **[Settings export & import](Operator-Settings-Export-Import.md)** — non-emergency backup/restore for ongoing operations
+→ **[Settings export & import](Operator-Settings-Export-Import)** — non-emergency backup/restore for ongoing operations

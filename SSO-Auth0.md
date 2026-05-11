@@ -113,4 +113,4 @@ Inline toggle in the OIDC providers table, or uncheck **Enabled** in the row's e
 
 ## Next
 
-→ **[Okta](SSO-Okta.md)** or back to **[SSO Authentik](SSO-Authentik.md)**
+→ **[Okta](SSO-Okta)** or back to **[SSO Authentik](SSO-Authentik)**

@@ -88,4 +88,4 @@ Flip the inline switch in the **Enabled** column of the notifications table. PAT
 
 ## Next
 
-→ **[Slack webhook](Notify-Slack.md)** (similar pattern)
+→ **[Slack webhook](Notify-Slack)** (similar pattern)

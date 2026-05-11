@@ -57,7 +57,7 @@ After setting, you can sign in either via SSO or via username + password. Either
 
 ## API keys
 
-For scripted / programmatic access to Vitriol. See **[API keys & the CLI](User-API-Keys-CLI.md)** for the full guide.
+For scripted / programmatic access to Vitriol. See **[API keys & the CLI](User-API-Keys-CLI)** for the full guide.
 
 <!-- SCREENSHOT: Profile API keys section showing a table of existing keys with name + last used time, plus a "Create new key" button. -->
 
@@ -113,4 +113,4 @@ Nothing waits on a global Save — every section is independent.
 
 ## Next
 
-→ **[API keys & the CLI](User-API-Keys-CLI.md)**
+→ **[API keys & the CLI](User-API-Keys-CLI)**

@@ -116,4 +116,4 @@ If you want Keycloak-side role claims to influence Vitriol-side roles, that'd ne
 
 ## Next
 
-→ **[Auth0](SSO-Auth0.md)** or **[Okta](SSO-Okta.md)**
+→ **[Auth0](SSO-Auth0)** or **[Okta](SSO-Okta)**
