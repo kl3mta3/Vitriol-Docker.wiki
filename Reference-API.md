@@ -9,7 +9,8 @@ API surface is split into focused sub-pages so you can find what you need withou
 - **[Auth & SSO](Reference-API-Auth)** — sign in, sign up, refresh, password reset, SSO flow, sign-out
 - **[Conversions, Jobs, Files](Reference-API-Conversions)** — `/convert`, job lifecycle, output download, the Files tab
 - **[Users & Custom roles](Reference-API-Users)** — admin user management + custom-role CRUD
-- **[Server settings](Reference-API-Server)** — settings PATCH, secret key, export/import, test endpoints, restart, cert pull
+- **[Server settings](Reference-API-Server)** — settings PATCH, secret key, export/import, test endpoints (SMTP / S3 / Discord), restart, cert pull, storage + performance fields
+- **[Database providers](Reference-API-Database)** — provider CRUD, test/create-db/initialize-schema, migration worker + status, snapshot, set-active flow
 - **[Integrations: OIDC + Notifications](Reference-API-Integrations)** — multi-row OIDC providers, multi-channel notification webhooks
 - **[WebSocket: live job progress](Reference-API-Websocket)** — `/ws/jobs/{id}` event stream
 

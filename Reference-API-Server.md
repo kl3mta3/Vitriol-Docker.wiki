@@ -148,6 +148,41 @@ PATCH replaces the whole array per field — to add a format, GET the current va
 
 `age_unit` is `minutes`, `hours`, or `days`. `0` for `max_files` or `max_age` disables that bound.
 
+#### Storage backend
+
+```json
+// Save the S3 config (does NOT activate — that's a separate action).
+{
+  "s3_endpoint_url": "https://minio.example.com",
+  "s3_bucket": "vitriol-prod",
+  "s3_region": "us-east-1",
+  "s3_access_key": "AKIA...",
+  "s3_secret_key": "wJalrXUt...",     // write-only — never returned by GET
+  "s3_path_prefix": "vitriol/",
+  "s3_force_path_style": true
+}
+
+// Activate (or revert) — done as a separate PATCH so it's a deliberate flip.
+// The UI requires a typed-phrase confirmation before sending this.
+{ "storage_backend": "s3" }      // flip on
+{ "storage_backend": "local" }   // flip off
+```
+
+PATCH always invalidates the cached backend so the next conversion picks up the new config without a restart. The empty string in `s3_secret_key` clears the saved value; `null` (or omitting it) leaves it alone.
+
+GET surfaces an `s3_secret_key_set` boolean instead of the cleartext value (same pattern as SMTP / OAuth secrets). The `s3_last_test_at` / `s3_last_test_ok` columns let the UI show a sticky "last test result" pill.
+
+#### Performance
+
+```json
+{
+  "max_concurrent_conversions": 6,     // 1..16, clamped at the route
+  "streaming_safety_divisor": 3        // 2..8, clamped
+}
+```
+
+`max_concurrent_conversions` requires a restart (`ThreadPoolExecutor` isn't resizable in the stdlib). `streaming_safety_divisor` is pushed into the engine via `app.core.config.set_safety_divisor()` immediately — next conversion sees the new value.
+
 ## Test endpoints
 
 ### SMTP
@@ -164,6 +199,18 @@ Sends one test email through the current SMTP settings. `to` is optional — fal
 On failure returns `502 SMTP delivery failed (<ExceptionClass>): <message>` with the underlying exception class — handy for distinguishing 535 (bad credentials) from 421 (rate-limited) from timeout (network).
 
 Stamps `smtp_last_test_at` and `smtp_last_test_ok` on the settings row regardless of outcome.
+
+### S3 storage
+
+```http
+POST /api/v1/server/test-s3
+```
+
+Runs `head_bucket` against the saved S3 credentials. Returns 200 with `{"message": "S3 connection ok."}` on success or 502 with the underlying boto3 error on failure. Stamps `s3_last_test_at` / `s3_last_test_ok` on the settings row regardless of outcome.
+
+Required before the **Activate S3** button unlocks — the UI gates activation on `s3_last_test_ok=true`. Backend gates the test on having bucket + access key + saved secret.
+
+Cache-invalidates the active storage backend so the next conversion picks up freshly-saved config without a restart.
 
 ### Discord (legacy)
 
@@ -317,4 +364,4 @@ No auth required. Used by Docker healthcheck + external monitors.
 
 ## Next
 
-→ **[OIDC providers + Notification channels](Reference-API-Integrations)**
+→ **[Database providers API](Reference-API-Database)** or **[OIDC providers + Notification channels](Reference-API-Integrations)**

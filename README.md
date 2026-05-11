@@ -89,6 +89,7 @@ Keep images under 600 KB each. Crop to the relevant region — full-page screens
   - [Conversions, Jobs, Files](Reference-API-Conversions)
   - [Users & Custom roles](Reference-API-Users)
   - [Server settings](Reference-API-Server)
+  - [Database providers](Reference-API-Database)
   - [Integrations: OIDC + Notifications](Reference-API-Integrations)
   - [WebSocket: live job progress](Reference-API-Websocket)
 - [Glossary](Reference-Glossary)
