@@ -1,5 +1,38 @@
-# Vitriol — User Wiki
+<div align="center">
 
+# Vitriol-User Wiki
+
+</div>
+
+<p align="center">
+<em>Visita Interiora Terrae Rectificando Invenies Occultum Lapidem</em>
+</p>
+
+<p align="center">
+  <img src="[images/logo-256.png](/resources/icons/logo-256.png)" alt="Vitriol" width="160"/>
+</p>
+
+<p align="center">
+<em>Visit the interior of the earth; by rectification you will find the hidden stone.</em>
+</p>
+
+---
+
+<p align="center">
+  <em>Self-hostable web port of <a href="https://github.com/kl3mta3/Vitriol">Vitriol</a> — file converter with Philosopher's Stone steganographic mode, plus user accounts, role-based access, and an HTTP API.</em>
+</p>
+
+![License](https://img.shields.io/badge/license-ELv2-orange?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Repo size](https://img.shields.io/github/repo-size/kl3mta3/Vitriol-Docker?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/kl3mta3/Vitriol-Docker?style=flat-square)
+![Stars](https://img.shields.io/github/stars/kl3mta3/Vitriol-Docker?style=flat-square)
+![Docker Hub pulls](https://img.shields.io/docker/pulls/kl3mta3/vitriol-docker?style=flat-square)
+![Docker image size](https://img.shields.io/docker/image-size/kl3mta3/vitriol-docker/latest?style=flat-square)
+
+---
 Welcome. This wiki has step-by-step walkthroughs with screenshots covering every flow in Vitriol — from first-boot setup, through SSO and notification integrations, to day-to-day use of conversions and the files tab.
 
 Looking for a one-screen reference instead? The **in-app guide** at `/admin/server/guide` documents every field on the server-settings page. This wiki is for the longer journeys: "Set up Authentik end-to-end," "Create a custom role for beta testers," "Run my first conversion."
