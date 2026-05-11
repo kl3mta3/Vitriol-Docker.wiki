@@ -115,4 +115,4 @@ Clear the offending tier's cell (delete the extension from the comma list) and c
 
 ## Next
 
-→ **[Settings export & import](Operator-Settings-Export-Import)**
+→ **[Storage backend (local / S3)](Operator-Storage)** or **[Performance tuning](Operator-Performance)**

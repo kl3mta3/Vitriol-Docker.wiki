@@ -34,6 +34,9 @@ Keep images under 600 KB each. Crop to the relevant region — full-page screens
 - [SSL cert pull](Operator-SSL-Cert-Pull)
 - [Output retention policies](Operator-Output-Retention)
 - [Disabled formats (three-tier system)](Operator-Disabled-Formats)
+- [Storage backend (local / S3)](Operator-Storage)
+- [Performance tuning](Operator-Performance)
+- [Database providers & migration](Operator-Database-Providers)
 - [Settings export & import](Operator-Settings-Export-Import)
 - [Recovery from /data/server_config.json](Operator-Recovery)
 
@@ -81,7 +84,13 @@ Keep images under 600 KB each. Crop to the relevant region — full-page screens
 
 - [Permissions matrix](Reference-Permissions-Matrix)
 - [Supported file formats](Reference-Format-Support)
-- [API endpoints quick-reference](Reference-API)
+- [API overview](Reference-API)
+  - [Auth & SSO](Reference-API-Auth)
+  - [Conversions, Jobs, Files](Reference-API-Conversions)
+  - [Users & Custom roles](Reference-API-Users)
+  - [Server settings](Reference-API-Server)
+  - [Integrations: OIDC + Notifications](Reference-API-Integrations)
+  - [WebSocket: live job progress](Reference-API-Websocket)
 - [Glossary](Reference-Glossary)
 
 ---

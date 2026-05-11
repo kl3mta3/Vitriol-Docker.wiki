@@ -1,192 +1,77 @@
-# API endpoints quick-reference
+# API reference — overview
 
-Concise list of every HTTP API surface. For interactive exploration, your install also serves Swagger at `/docs`.
+Vitriol exposes an HTTP API at `/api/v1/`. Everything the web UI does is also doable from the API — same authentication, same role gates, same engine.
 
-All endpoints are under `/api/v1/`. Authentication: `Authorization: Bearer <api-key>` for API access, or session cookies for browser-driven flows.
+## Quick links
+
+API surface is split into focused sub-pages so you can find what you need without scrolling:
+
+- **[Auth & SSO](Reference-API-Auth)** — sign in, sign up, refresh, password reset, SSO flow, sign-out
+- **[Conversions, Jobs, Files](Reference-API-Conversions)** — `/convert`, job lifecycle, output download, the Files tab
+- **[Users & Custom roles](Reference-API-Users)** — admin user management + custom-role CRUD
+- **[Server settings](Reference-API-Server)** — settings PATCH, secret key, export/import, test endpoints, restart, cert pull
+- **[Integrations: OIDC + Notifications](Reference-API-Integrations)** — multi-row OIDC providers, multi-channel notification webhooks
+- **[WebSocket: live job progress](Reference-API-Websocket)** — `/ws/jobs/{id}` event stream
+
+For a curated highlights page aimed at developers evaluating Vitriol, see [vitriol.rocks/api.html](https://vitriol.rocks/api.html).
+
+For machine-generated, always-current API schema, hit `/docs` on your deployment (Swagger UI) or `/openapi.json` (raw spec).
 
 ## Authentication
 
-| Method | Path | Purpose | Auth |
-|---|---|---|---|
-| POST | `/auth/signup` | Create new user account | None |
-| POST | `/auth/signin` | Username/password sign-in | None |
-| POST | `/auth/refresh` | Renew access token via refresh cookie | Cookie |
-| POST | `/auth/logout` | Clear session cookies | Cookie |
-| GET | `/auth/verify?token=...` | Consume verification token (signup or change-email) | None |
-| POST | `/auth/password-reset` | Request password reset email | None |
-| POST | `/auth/password-reset/confirm` | Consume reset token, set new password | None |
-| GET | `/auth/policy` | Public: allow_signup status + enabled SSO providers | None |
-| GET | `/auth/sso/<provider>/start` | Start OAuth/OIDC flow | None |
-| GET | `/auth/sso/<provider>/callback` | OAuth/OIDC callback (browser-redirected here) | None |
+Two paths into the API, depending on how you're calling:
 
-Add `?test=1` to `/sso/<provider>/start` for test mode (no account created, renders test-result page).
+### API key (the normal path for scripts)
 
-Add `?debug=1` for diagnostic output (shows the exact redirect URI Vitriol will send).
-
-## Profile (self-service)
-
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/me` | Get your user profile |
-| PATCH | `/me` | Update email or theme |
-| POST | `/me/password` | Change your password |
-| GET | `/me/api-keys` | List your API keys |
-| POST | `/me/api-keys` | Create a new API key (shown once) |
-| DELETE | `/me/api-keys/<id>` | Revoke a key |
-| POST | `/me/request-access` | (Viewer) request role upgrade |
-
-## Conversions
-
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/formats` | List supported formats (filtered by role) |
-| POST | `/convert` | Submit a conversion (multipart: file + dst_ext + flags) |
-| GET | `/jobs/<id>` | Job status + metadata |
-| DELETE | `/jobs/<id>` | Cancel an in-flight job |
-| GET | `/jobs/<id>/result` | Stream the output file |
-| POST | `/jobs/download-zip` | Bulk download as ZIP |
-| WS | `/ws/jobs/<id>?token=...` | Live progress events |
-
-Convert payload:
+Issue a key from your **Profile → API keys** section. Vitriol shows it once on creation as `vit_<prefix>_<secret>`. Pass it as a Bearer token:
 
 ```bash
-curl -X POST /api/v1/convert \
-  -H "Authorization: Bearer ..." \
-  -F "[email protected]" \
-  -F "dst_ext=.png" \
-  -F "stone=false" \
-  -F "self_compile_target=" \      # 'py' or 'exe' or empty
-  -F "password=" \                  # Stone per-file password
-  -F "verify_round_trip=false" \
-  -F "preserve_animations=true"
+curl https://app.vitriol.rocks/api/v1/me \
+  -H "Authorization: Bearer vit_..."
 ```
 
-## Files
+The key inherits your user's role and capabilities — admin users issue admin keys; regular users issue user-scoped keys.
 
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/files` | List your conversion outputs still on disk |
-| DELETE | `/files/<job_id>` | Delete an output file (job row stays for audit) |
+### Session cookie (browser-driven UI)
 
-Admins with `view_others_files`: GET returns everyone's files; an `is_own: false` flag distinguishes other users' rows.
+When users sign in via `/signin`, Vitriol sets `vitriol_access` (15 min) and `vitriol_refresh` (30 days) HttpOnly cookies. Browser-driven code paths use those automatically.
 
-## Users (admin)
+API clients can also use cookies — see [Reference-API-Auth](Reference-API-Auth) for the `/auth/signin` flow.
 
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/users` | List users (with `?include_unverified=1` to show pending-verification rows) |
-| POST | `/users` | Create a user manually |
-| GET | `/users/<id>` | Get a specific user |
-| PATCH | `/users/<id>` | Update role, email, grants, limits, etc. |
-| DELETE | `/users/<id>` | Hard-delete a user (cascade to jobs, keys, etc.) |
-| POST | `/users/<id>/suspend` | Suspend with `{"hours": N, "reason": "..."}` |
-| POST | `/users/<id>/unsuspend` | Immediate unsuspend |
-| POST | `/users/<id>/ban` | Permanent ban |
-| POST | `/users/<id>/unban` | Lift ban |
-| POST | `/users/<id>/approve` | Approve pending user → role |
-| POST | `/users/<id>/deny` | Deny pending user (deletes account) |
-| POST | `/users/<id>/reset-credentials` | Set new email/username/temp password |
-| POST | `/users/<id>/grant-stone` | Toggle stone_enabled grant |
-| POST | `/users/<id>/revoke-stone` | Remove the grant |
-| POST | `/users/<id>/grant-self-compile` | Toggle self_compile_enabled grant |
-| POST | `/users/<id>/revoke-self-compile` | Remove the grant |
+## Response shapes
 
-## Roles (admin)
+Every endpoint returns JSON unless documented otherwise (file streaming, etc.). Success responses are the resource directly or a `{"message": "..."}` envelope for actions with no body.
 
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/roles` | List custom roles |
-| POST | `/roles` | Create custom role |
-| PATCH | `/roles/<id>` | Update name, base_role, capabilities |
-| DELETE | `/roles/<id>` | Delete custom role (cascade: users on this role lose the overlay) |
+Errors return `{"detail": "<reason>"}`. Validation errors (`422`) use FastAPI's standard `{"detail": [{"loc": [...], "msg": "...", "type": "..."}, ...]}` shape — the web UI flattens this for display.
 
-## Server settings (super admin)
+## HTTP status codes
 
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/server/settings` | Read current settings |
-| PATCH | `/server/settings` | Update settings |
-| POST | `/server/restart` | Restart the container |
-| POST | `/server/test-email` | Send test SMTP email |
-| POST | `/server/test-discord` | (Legacy) test Discord webhook directly |
-| GET | `/server/secret-key` | Reveal current key |
-| POST | `/server/secret-key/rotate` | Generate new key, re-encrypt secrets, restart |
-| POST | `/server/refresh-certs` | Trigger cert-pull (webhook or script mode) |
-| POST | `/server/export` | Settings export (returns JSON envelope) |
-| POST | `/server/import` | Settings import |
-
-## OIDC providers (super admin)
-
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/server/oidc-providers` | List configured OIDC providers |
-| POST | `/server/oidc-providers` | Create new OIDC provider |
-| PATCH | `/server/oidc-providers/<id>` | Update |
-| DELETE | `/server/oidc-providers/<id>` | Remove |
-
-## Notification channels (super admin)
-
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/server/notification-channels` | List channels |
-| POST | `/server/notification-channels` | Create channel |
-| PATCH | `/server/notification-channels/<id>` | Update channel |
-| DELETE | `/server/notification-channels/<id>` | Delete channel |
-| POST | `/server/notification-channels/<id>/test` | Fire a one-off test message |
-
-## Health & meta
-
-| Method | Path | Purpose | Auth |
-|---|---|---|---|
-| GET | `/health` | Liveness check (for Docker healthcheck) | None |
-| GET | `/docs` | Swagger UI for interactive API exploration | Auth required for protected endpoints |
-| GET | `/openapi.json` | OpenAPI spec | None |
-
-## WebSocket: live job progress
-
-```bash
-wscat -c "wss://app.vitriol.rocks/ws/jobs/42?token=vit_..."
-```
-
-Events:
-
-```json
-{"type": "snapshot", "status": "running", "progress": 0.42}
-{"type": "progress", "progress": 0.85}
-{"type": "warning", "message": "PDF page 3 missing fonts; substituted Helvetica"}
-{"type": "done", "bytes_out": 234567}
-```
-
-Terminal events (`done` / `failed` / `cancelled`) close the connection.
-
-## Response patterns
-
-**Success**: `2xx` with a JSON body. Conversion submit returns `{job_id}`; most others return the updated resource.
-
-**Validation errors** (`422`): FastAPI's standard format — `{detail: [{loc, msg, type}, ...]}`. The web UI flattens this for display.
-
-**Auth errors** (`401`): missing or invalid bearer token / cookie. Refresh or re-sign-in.
-
-**Permission errors** (`403`): authenticated but lacks the required capability. The detail message names what's needed.
-
-**Not found** (`404`): resource doesn't exist or you don't have permission to see it (some endpoints return 404 instead of 403 to avoid leaking existence).
-
-**Rate limited** (`429`): hit a per-minute or daily cap.
-
-**Server errors** (`5xx`): unexpected. Check `docker logs <container>` for the traceback.
-
-## Versioning
-
-The current API is `v1`. Path prefix `/api/v1/`. Future versions will live at `/api/v2/`. The version is part of the URL, not a header — `Accept` headers don't switch behavior.
+| Code | Meaning |
+|---|---|
+| `2xx` | Success — body holds the resource |
+| `400` | Bad request — usually means a malformed payload or invalid enum value. Body's `detail` explains. |
+| `401` | Missing or invalid token / API key |
+| `403` | Authenticated but lacks the required capability |
+| `404` | Resource not found, OR caller can't see it (some endpoints return 404 instead of 403 to avoid leaking existence) |
+| `409` | Conflict — duplicate username, duplicate email, etc. |
+| `413` | Upload exceeds the user's effective `max_file_size_bytes` cap |
+| `422` | Pydantic validation error |
+| `429` | Rate limit exceeded — per-minute cap or daily conversion quota |
+| `502` | Upstream error — SSO IdP failed, SMTP rejected, etc. Body includes the underlying exception class |
+| `5xx` | Server error — check container logs for the traceback |
 
 ## Rate limits
 
-Global limit: configurable via Server settings → Limits → Global rate limit / min.
+- **Per-minute request rate** — configurable globally + per-role + per-user. Hit one → `429`.
+- **Daily conversion quota** — counter resets at UTC midnight. Hit one → `429` with `Daily limit reached (X/Y)`.
+- **Upload size** — three-tier resolution (per-user → custom-role → server default); see [Server settings](Reference-API-Server) for the layered cap.
 
-Per-user limit: per-role default, can be overridden per-user. Header `X-RateLimit-Remaining` shows how many requests are left this minute.
+Super admin has no daily cap and no file-size cap.
 
-Daily conversion limits are a separate counter — `429` with `Daily limit reached (X/Y)` when hit.
+## Versioning
+
+Current API is `v1`. Path prefix `/api/v1/`. Future versions live at `/api/v2/`. Version is in the URL, not a header — no `Accept`-header negotiation.
 
 ## Next
 
-→ **[Glossary](Reference-Glossary)**
+→ **[Authentication & SSO](Reference-API-Auth)** to get started
