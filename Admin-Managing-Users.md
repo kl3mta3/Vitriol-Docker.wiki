@@ -55,6 +55,7 @@ Click **Manage** on any row.
 | **Self-compile enabled** | Admin (per the Self-compile defaults page) |
 | **Daily conversion limit** | Per-user override of the role default. Empty = use role default. |
 | **Rate limit per minute** | Per-user override of the role default. Empty = use role default. |
+| **File Retention Age** | Per-user override of the role default. Empty = use role default. |
 
 ### Saving
 
