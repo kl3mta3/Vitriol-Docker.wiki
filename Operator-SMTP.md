@@ -121,6 +121,21 @@ On failure, the error includes the exception class so you can diagnose:
 
 **"Test email succeeded but real signup emails don't arrive"** — check the container log (`docker logs <container>`) for `SMTP send failed` lines. The full SMTP error is logged there. Most common: the From address differs from what you saved (e.g. trailing whitespace in the field) and the receiving server flags it.
 
+## Email appearance
+
+Vitriol HTML emails automatically reflect your server's branding settings — no extra configuration needed.
+
+| What changes | Where it comes from |
+|---|---|
+| **Logo** at the top of every email | **Server settings → Branding → Logo** (upload a custom image, or leave as the default Vitriol logo) |
+| **Header bar color** | The primary accent color of your configured **Default theme** |
+| **Glyph border** above and below the email card | The **Border style** set under Server settings → Appearance |
+| **Button color** | Same as the header bar — matches the active theme |
+
+If you change the logo or theme after emails have already been sent, previously delivered emails won't update (they're already in recipients' inboxes), but all future sends will use the new appearance.
+
+> **Note for Gmail users:** Gmail proxies and caches linked images. A logo change takes effect on new sends immediately, but images in already-delivered emails may continue showing the old logo in Gmail's cache for some time. This is a Gmail behavior outside Vitriol's control.
+
 ## Disabling SMTP without clearing credentials
 
 Uncheck **SMTP enabled** at the top of the section, click Save settings. Outbound mail is paused — `_send()` returns False with a log line — until you re-enable it. Useful during a maintenance window or while migrating providers.

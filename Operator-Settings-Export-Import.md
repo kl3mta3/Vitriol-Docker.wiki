@@ -19,6 +19,7 @@ The export captures every operator-set value:
 - Self-compile defaults: super admin / admin toggles
 - Custom roles: every operator-defined role + its capability set
 - Password sign-in toggle
+- Tips: the `tips_enabled` toggle (individual tip bodies are not exported — they're content, not config)
 
 Not included (intentionally):
 - User accounts (sign in as users on the new install separately)
@@ -51,19 +52,18 @@ Unencrypted export (truncated):
 {
   "format": "vitriol-settings-v1",
   "exported_at": "2026-03-01T12:34:56Z",
-  "exported_by": "MasterLocke",
   "vitriol_version": "1.1.1",
   "hash": "sha256:abc123...",
-  "payload": {
-    "server": {
+  "encrypted": false,
+  "settings": {
+    "server_settings": {
       "public_base_url": "https://app.vitriol.rocks",
       "smtp_host": "smtp.purelymail.com",
       "smtp_password": "<plaintext-here>",
       "...": "..."
     },
-    "oidc_providers": [...],
-    "custom_roles": [...],
-    "notification_channels": [...]
+    "oidc_providers": [],
+    "custom_roles": []
   }
 }
 ```
@@ -72,11 +72,14 @@ Encrypted export:
 
 ```json
 {
-  "format": "vitriol-settings-v1-encrypted",
+  "format": "vitriol-settings-v1",
   "exported_at": "2026-03-01T12:34:56Z",
+  "vitriol_version": "1.1.1",
   "hash": "sha256:abc123...",
-  "kdf": {"algorithm": "pbkdf2-sha256", "salt": "...", "iterations": 200000},
-  "payload_encrypted": "<base64 fernet blob>"
+  "encrypted": true,
+  "kdf": "pbkdf2-sha256-200000",
+  "salt": "<base64>",
+  "ciphertext": "<fernet token, base64-urlsafe>"
 }
 ```
 

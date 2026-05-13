@@ -14,12 +14,14 @@ Each theme is a card with a name and a small preview. Click a card → applies i
 
 | Theme | Vibe |
 |---|---|
-| **Default** (Alchemical) | Purple/blue dark mode with Cinzel display font. The "house style." |
-| **Solarized Dark** | Easier-on-the-eyes warm dark with the classic Solarized palette |
-| **High Contrast** | Pure white-on-black, no decorative borders. Accessibility-first. |
-| **Vitriol Light** | Same alchemical palette inverted for daytime use |
+| **Default** (Alchemical) | Purple/blue dark mode with Cinzel display font and alchemical border. The "house style." |
+| **Crimson** | Deep red primary accent, gold secondary. Blood-ritual aesthetic. |
+| **Verdant** | Emerald green on a near-black forest background, brass secondary accent. |
+| **Cobalt** | Deep navy background, ice-blue primary. Cool and minimal. |
+| **Parchment** | The only light theme. Warm paper tones, dark ink, purple accent. |
+| **Obsidian** | Near-pure black, no gradients, gray accent. Maximally stark. |
 
-The default theme is what new accounts get — change to whatever you prefer.
+The default theme for new accounts is set by the operator in **Server settings → Appearance**. You can override it to any theme you prefer from your Profile page — your choice is stored per-account.
 
 ## How themes work
 
@@ -41,6 +43,12 @@ No page reload needed. The change is instant.
 Your theme choice is stored on your user row (`theme` column). It applies on every page you visit while signed in.
 
 If you sign out (or open Vitriol in an incognito window), you get the default theme until you sign in again.
+
+## Server default theme
+
+Operators can set a server-wide default theme under **Server settings → Appearance → Default theme**. This is what every visitor sees before they sign in, and what new accounts start with. Users can change it in their own Profile at any time.
+
+Operators can also disable per-user theme switching entirely (same Appearance section). When that toggle is off, everyone sees the server default and the Profile theme picker is hidden.
 
 ## Custom themes (operator-added)
 
